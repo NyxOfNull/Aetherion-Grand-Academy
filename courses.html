@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Courses | Aetherion Grand Academy</title>
+
+    <!-- google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- style sheet -->
+    <link rel="stylesheet" href="style.css">
+
+
+        <style>
+        .hero {
+            background:
+                linear-gradient(rgba(10, 17, 36, .80),
+                    rgba(10, 17, 36, .85)),
+                url(images/course-hero.png);
+
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- page header -->
+    <header class="page-header">
+        <!-- logo -->
+        <a href="home.html" class="logo-anchor"><img class="logo" src="images/logo.png" alt="Aetherion Grand Academy">
+            <div><span>Aetherion</span><small>Grand Academy</small></div>
+        </a>
+
+        <!-- navigation -->
+        <nav>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="courses.html" aria-current="page">Courses</a></li>
+                <li><a href="faculty.html">Faculty & Students</a></li>
+                <li><a href="admission.html">Admissions</a></li>
+            </ul>
+        </nav>
+
+        <!-- call to action button -->
+        <a href="admission.html" class="btn btn-primary">Apply Now</a>
+    </header>
+
+    <!-- main content -->
+    <main>
+        <!-- Hero -->
+        <section class="hero">
+            <header>
+                <p class="eyebrow-tag">Academic Programs</p>
+                <h1>Courses of Aetherion</h1>
+                <p class="sub-title">What Will You Become?</p>
+            </header>
+            <p class="body-text">From the smallest spark of elemental mana to the manipulation of stars
+                themselves, Aetherion offers a path for every kind of power.</p>
+        </section>
+
+        <!-- Learning Paths / Categories -->
+        <section class="learning-paths">
+            <header>
+                <h2>Learning Paths</h2>
+            </header>
+            <ul class="categories-grid">
+                <li>
+                    <article class="category-card">
+                        <span class="category-icon" aria-hidden="true"><svg fill="currentColor" version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 512 512" xml:space="preserve"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <g> <g> <path d="M509.293,422.101l-91.253-91.247l39.905-39.903c3.61-3.61,3.61-9.46,0-13.07c-3.61-3.61-9.458-3.61-13.067,0 l-30.392,30.392l-84.025-87.192l90.403-87.107c1.299-1.254,2.211-2.87,2.608-4.65l18.482-83.167 c0.668-3.014-0.217-6.161-2.346-8.393c-2.139-2.236-5.243-3.237-8.275-2.716L352.83,48.867c-1.877,0.332-3.592,1.227-4.936,2.572 l-92.129,92.126l-84.169-87.343c-1.254-1.299-2.87-2.211-4.647-2.608L83.781,35.132c-3.014-0.641-6.154,0.214-8.393,2.344 c-2.229,2.132-3.249,5.245-2.716,8.277l13.816,78.5c0.334,1.877,1.227,3.594,2.572,4.936l90.743,90.743 c-0.618,0.377-1.211,0.808-1.746,1.34l-82.419,82.421l-35.05-35.053c-3.61-3.61-9.458-3.61-13.067,0c-3.61,3.61-3.61,9.46,0,13.07 l46.439,46.436L2.707,419.394C0.975,421.127,0,423.473,0,425.927s0.975,4.801,2.707,6.534l39.21,39.208 c1.805,1.807,4.169,2.71,6.534,2.71c2.364,0,4.729-0.902,6.534-2.71l91.249-91.246l39.901,39.901 c1.805,1.803,4.169,2.705,6.534,2.705c2.365,0,4.729-0.903,6.534-2.705c3.61-3.61,3.61-9.46,0-13.07l-30.391-30.391l85.514-82.41 l86.992,86.992l-35.05,35.05c-3.61,3.61-3.61,9.46,0,13.07c1.805,1.802,4.169,2.705,6.534,2.705c2.364,0,4.729-0.903,6.534-2.705 l46.434-46.434l91.249,91.249c1.805,1.805,4.169,2.707,6.533,2.707c2.365,0,4.729-0.903,6.534-2.707l39.21-39.21 c1.733-1.733,2.707-4.081,2.707-6.534C512,426.178,511.025,423.834,509.293,422.101z M358.904,66.573l62.006-10.919 l-14.881,66.951l-88.39,85.166l-49.047-50.895L358.904,66.573z M48.451,452.071l-26.143-26.143l84.72-84.713l26.139,26.139 L48.451,452.071z M155.738,363.793l-1.34-1.342c-0.39-0.659-0.835-1.293-1.401-1.859c-0.566-0.569-1.202-1.013-1.861-1.403 l-35.93-35.928c-0.39-0.668-0.837-1.309-1.41-1.881c-0.573-0.571-1.214-1.02-1.879-1.41l-3.21-3.21l82.419-82.416 c0.535-0.535,0.963-1.128,1.34-1.746l48.787,48.785L155.738,363.793z M360.864,361.896c-0.659,0.39-1.295,0.835-1.861,1.403 c-0.566,0.566-1.013,1.2-1.401,1.859l-3.22,3.222l-250.188-250.2L93.275,56.177l66.951,14.881l241.189,250.288l-1.331,1.331 c-0.666,0.39-1.309,0.839-1.879,1.41c-0.573,0.573-1.02,1.214-1.41,1.882L360.864,361.896z M463.549,454.776l-84.715-84.715 l26.139-26.139l84.72,84.713L463.549,454.776z"></path> </g> </g> </g></svg></span>
+                        <h3 class="category-title">Combat & Elemental</h3>
+                        <p class="category-description">Physical and elemental mastery for battle mages and warriors.
+                        </p>
+                    </article>
+                </li>
+                <li>
+                    <article class="category-card">
+                        <span class="category-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <circle cx="12" cy="12" r="2" stroke="currentColor" stroke-width="1.5"></circle> <path d="M12 10C17 10 16.6 22 9 22" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path> <path d="M12.3115 14C7.31152 14 7.71152 2 15.3115 2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path> <path d="M10.6313 10.6961C14.1669 7.16053 22.3693 15.9287 16.9953 21.3027" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="2 2"></path> <path d="M13.6802 13.3039C10.1447 16.8395 1.94222 8.07135 7.31623 2.69734" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="2 2"></path> <path d="M10.8516 13.5242C7.31605 9.98865 16.0842 1.78622 21.4582 7.16023" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="2 2"></path> <path d="M13.4599 10.4758C16.9955 14.0113 8.22736 22.2138 2.85334 16.8398" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="2 2"></path> <path d="M10 12.3115C10 7.31152 22 7.71152 22 15.3115" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path> <path d="M14 12C14 17 2 16.6 2 9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path> </g></svg></span>
+                        <h3 class="category-title">Cosmic & Divine</h3>
+                        <p class="category-description">High-tier magic reserved for the most gifted students.</p>
+                    </article>
+                </li>
+                <li>
+                    <article class="category-card">
+                        <span class="category-icon" aria-hidden="true"><svg fill="currentColor" version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 511.997 511.997" xml:space="preserve"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <g> <g> <g> <path d="M103.962,372.583l-21.196-1.25c-5.252-0.317-10.278,1.441-14.2,4.924l-15.872,14.104 c-3.922,3.484-6.251,8.286-6.561,13.524l-1.25,21.194c-0.309,5.236,1.439,10.279,4.924,14.201l14.103,15.87 c3.484,3.921,8.285,6.251,13.523,6.56l21.196,1.251c0.394,0.023,0.788,0.035,1.18,0.035c4.81,0,9.394-1.737,13.019-4.959 l15.872-14.104c0.001,0,0.001-0.001,0.002-0.001c3.921-3.486,6.25-8.289,6.558-13.521l1.251-21.195 c0.309-5.236-1.44-10.28-4.924-14.201l-14.104-15.871C114,375.221,109.198,372.892,103.962,372.583z M120.716,408.282 l-1.25,21.198c-0.059,1.001-0.523,1.959-1.275,2.626l-15.869,14.103c-0.751,0.668-1.763,1.013-2.76,0.957l-21.194-1.251 c-1.018-0.06-1.951-0.513-2.628-1.274l-14.103-15.87c-0.678-0.763-1.018-1.743-0.957-2.76l1.249-21.194 c0.06-1.018,0.512-1.951,1.274-2.629l15.872-14.103c0.705-0.627,1.596-0.964,2.53-0.964c0.076,0,0.153,0.002,0.23,0.006 l21.195,1.251c1.003,0.059,1.96,0.524,2.628,1.275l14.104,15.872C120.427,406.274,120.776,407.28,120.716,408.282z"></path> <path d="M502.804,432.322L324,261.881l65.665-58.349l46.232,2.727c9.646,0.574,18.965-2.656,26.201-9.085l28.505-25.33 c7.234-6.428,11.533-15.288,12.104-24.951l1.605-27.202c0.413-7.002-3.399-13.504-9.708-16.565 c-6.309-3.058-13.776-2.028-19.017,2.631l-46.604,41.41c-0.372,0.332-0.775,0.387-1.053,0.365 c-0.275-0.016-0.672-0.114-1.003-0.486l-29.344-33.024c-0.534-0.601-0.479-1.523,0.12-2.057l45.617-40.534 c5.243-4.658,7.146-11.951,4.849-18.577c-2.297-6.627-8.307-11.176-15.308-11.588l-25.34-1.495 c-9.656-0.569-18.964,2.656-26.2,9.085l-28.506,25.33c-7.234,6.43-11.533,15.291-12.104,24.979l-2.592,46.674l-70.312,62.478 l-93.528-89.154l42.937-64.082c6.814-10.17,5.477-23.835-3.18-32.492l-9.597-9.596c-8.658-8.659-22.323-9.994-32.493-3.179 l-66.014,44.232c-5.238-4.628-11.939-7.177-18.943-7.177c-7.646,0-14.836,2.978-20.242,8.384l-6.012,6.013 c-10.614,10.613-11.219,27.426-1.576,38.761l-17.205,17.205c-3.089,3.09-3.089,8.099,0,11.187c3.091,3.089,8.099,3.089,11.189,0 l22.629-22.629c0,0,0.001-0.001,0.002-0.002l35.496-35.496c0.003-0.003,0.006-0.007,0.01-0.011l1.662-1.662 c0.454-0.452,0.952-0.864,1.486-1.221l66.326-44.441c3.914-2.622,9.167-2.105,12.498,1.223l9.597,9.597 c3.33,3.33,3.845,8.586,1.224,12.497l-44.441,66.325c-0.358,0.534-0.769,1.034-1.224,1.489l-21.271,21.271l-17.252,17.252 c-0.001,0.001-0.002,0.003-0.004,0.004l-55.692,55.692c-3.855,3.855-10.13,3.857-13.987,0.001l-9.009-9.008l69.53-69.528 c3.089-3.09,3.089-8.099,0-11.188c-3.089-3.09-8.098-3.091-11.189,0l-69.529,69.528l-11.285-11.285 c-1.867-1.868-2.896-4.351-2.896-6.992c0-2.641,1.029-5.124,2.898-6.992l12.338-12.339c3.089-3.089,3.089-8.099-0.001-11.187 c-3.088-3.091-8.098-3.089-11.187,0L7.532,151.653C2.675,156.509,0,162.967,0,169.834s2.675,13.324,7.531,18.18l16.874,16.874 c0.002,0.002,0.003,0.003,0.005,0.005c0.002,0.002,0.003,0.003,0.005,0.005l14.598,14.598c5.012,5.011,11.595,7.519,18.179,7.519 c6.584,0,13.168-2.506,18.181-7.519l49.968-49.968l85.35,89.537l-28.839,25.626c-3.267,2.902-3.561,7.903-0.659,11.168 c2.902,3.265,7.903,3.56,11.168,0.658l158.727-141.042c1.576-1.4,2.527-3.371,2.644-5.474l2.773-49.935 c0.321-5.442,2.742-10.434,6.817-14.055l28.505-25.33c4.077-3.622,9.323-5.434,14.76-5.118l25.341,1.495 c0.24,0.015,0.971,0.058,1.291,0.977c0.319,0.92-0.229,1.406-0.409,1.566l-45.618,40.535c-7.121,6.329-7.765,17.271-1.438,24.394 l29.344,33.024c3.065,3.45,7.291,5.5,11.898,5.772c4.616,0.279,9.047-1.267,12.495-4.332l46.603-41.41 c0.18-0.16,0.727-0.647,1.604-0.221c0.875,0.424,0.832,1.156,0.818,1.397l-1.605,27.201c-0.322,5.444-2.742,10.436-6.817,14.056 l-28.506,25.329c-4.076,3.622-9.31,5.445-14.761,5.119l-49.503-2.921c-2.094-0.12-4.153,0.591-5.72,1.983L159.649,386.755 c-2.284,2.028-3.194,5.19-2.343,8.122c0.49,1.686,0.686,3.425,0.583,5.172l-2.477,41.973c-0.242,4.084-2.058,7.83-5.115,10.546 l-31.432,27.93c-3.057,2.717-6.983,4.078-11.073,3.839l-41.973-2.476c-4.083-0.242-7.829-2.058-10.546-5.116l-27.93-31.431 c-2.716-3.058-4.08-6.99-3.839-11.072l2.477-41.975c0.241-4.083,2.057-7.828,5.115-10.544l31.433-27.931 c3.057-2.717,6.991-4.08,11.072-3.838l41.975,2.477c1.846,0.109,3.65,0.553,5.36,1.32c2.84,1.272,6.163,0.762,8.489-1.306 l40.598-36.075c3.267-2.902,3.561-7.903,0.659-11.168c-2.904-3.266-7.905-3.562-11.168-0.658l-37.147,33.008 c-1.916-0.49-3.875-0.796-5.862-0.913l-41.975-2.477c-8.295-0.489-16.298,2.283-22.514,7.805l-31.432,27.93 c-6.218,5.524-9.911,13.139-10.4,21.44l-2.477,41.975c-0.489,8.301,2.283,16.297,7.807,22.514l27.93,31.432 c5.524,6.217,13.139,9.91,21.441,10.399l41.974,2.476c0.629,0.037,1.253,0.056,1.876,0.056c7.623,0,14.891-2.755,20.637-7.861 l31.432-27.929c6.216-5.523,9.91-13.136,10.4-21.441l2.477-41.975c0.107-1.808,0.056-3.612-0.15-5.398l90.572-80.481 l173.697,182.22c5.402,5.845,13.059,9.197,21.023,9.197c0.001,0,0.001,0,0.001,0c7.642,0,14.829-2.977,20.236-8.383 l24.551-24.554c5.568-5.567,8.544-12.97,8.377-20.842C511.828,444.894,508.566,437.645,502.804,432.322z M70.424,88.76 c-3.467-5.015-2.939-11.871,1.498-16.307l6.013-6.014c2.417-2.418,5.633-3.749,9.052-3.749c2.612,0,5.13,0.791,7.253,2.253 L70.424,88.76z M222.526,248.549l-85.992-90.212l27.285-27.285l92.118,87.81L222.526,248.549z M492.428,462.394l-24.551,24.554 c-2.419,2.418-5.632,3.75-9.048,3.749c-3.627,0-6.975-1.47-9.428-4.139c-0.032-0.036-0.066-0.071-0.099-0.105l-173.36-181.866 l36.19-32.159l179.802,171.392c0.035,0.034,0.07,0.066,0.105,0.099c2.594,2.383,4.063,5.634,4.137,9.155 C496.25,456.593,494.919,459.903,492.428,462.394z"></path> </g> </g> </g> </g></svg></span>
+                        <h3 class="category-title">Engineering & Craft</h3>
+                        <p class="category-description">Runes, artifacts, and dimensional construction.</p>
+                    </article>
+                </li>
+                <li>
+                    <article class="category-card">
+                        <span class="category-icon" aria-hidden="true"><svg fill="currentColor"  version="1.1" id="Capa_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 437.312 437.312" xml:space="preserve"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <g> <g> <g> <path d="M102.817,247.995c-2.761,0-5-2.239-5-5c0-64.833,52.747-117.579,117.581-117.579c2.761,0,5,2.239,5,5 c0,2.761-2.239,5-5,5c-59.32,0-107.581,48.26-107.581,107.579C107.817,245.756,105.578,247.995,102.817,247.995z"></path> </g> <g> <path d="M231.208,52.621c-2.761,0-5-2.239-5-5c0-4.268-12.042-16.31-16.311-16.31c-2.761,0-5-2.239-5-5s2.239-5,5-5 c4.268,0,16.311-12.043,16.311-16.311c0-2.761,2.239-5,5-5c2.761,0,5,2.239,5,5c0,4.268,12.043,16.311,16.311,16.311 c2.761,0,5,2.239,5,5s-2.239,5-5,5c-4.268,0-16.311,12.042-16.311,16.31C236.208,50.383,233.969,52.621,231.208,52.621z M221.589,26.311c3.555,2.641,6.979,6.064,9.62,9.62c2.641-3.555,6.064-6.979,9.62-9.62c-3.555-2.641-6.979-6.065-9.62-9.62 C228.568,20.247,225.144,23.67,221.589,26.311z"></path> </g> <g> <path d="M56.707,174.07c-2.761,0-5-2.239-5-5c0-7.238-17.745-24.982-24.982-24.982c-2.761,0-5-2.239-5-5c0-2.761,2.239-5,5-5 c7.238,0,24.982-17.745,24.982-24.982c0-2.761,2.239-5,5-5s5,2.239,5,5c0,7.238,17.744,24.982,24.982,24.982c2.761,0,5,2.239,5,5 c0,2.761-2.239,5-5,5c-7.238,0-24.982,17.744-24.982,24.982C61.707,171.831,59.468,174.07,56.707,174.07z M39.685,139.088 c6.379,4.243,12.779,10.643,17.022,17.021c4.243-6.378,10.643-12.779,17.021-17.021c-6.378-4.243-12.779-10.643-17.021-17.022 C52.464,128.445,46.064,134.845,39.685,139.088z"></path> </g> <g> <path d="M386.51,211.226c-2.761,0-5-2.239-5-5c0-1.64-2.347-6.295-7.565-11.514c-5.218-5.218-9.874-7.565-11.513-7.565 c-2.761,0-5-2.239-5-5s2.239-5,5-5c1.64,0,6.295-2.347,11.514-7.564c5.218-5.218,7.565-9.874,7.565-11.513c0-2.761,2.239-5,5-5 c2.761,0,5,2.239,5,5c0,1.64,2.347,6.295,7.565,11.513c5.218,5.218,9.874,7.564,11.513,7.564c2.761,0,5,2.239,5,5s-2.239,5-5,5 c-1.639,0-6.295,2.347-11.513,7.565c-5.218,5.218-7.565,9.874-7.565,11.514C391.51,208.987,389.271,211.226,386.51,211.226z M374.63,182.147c4.425,3.153,8.728,7.455,11.88,11.88c3.152-4.425,7.455-8.728,11.88-11.88 c-4.425-3.152-8.728-7.455-11.88-11.88C383.357,174.693,379.055,178.995,374.63,182.147z"></path> </g> <g> <path d="M292.738,107.206c-2.761,0-5-2.239-5-5c0-9.137-21.413-30.551-30.549-30.551c-2.761,0-5-2.239-5-5c0-2.761,2.239-5,5-5 c9.136,0,30.549-21.414,30.549-30.551c0-2.761,2.239-5,5-5c2.761,0,5,2.239,5,5c0,9.137,21.416,30.551,30.553,30.551 c2.761,0,5,2.239,5,5c0,2.761-2.239,5-5,5c-9.137,0-30.553,21.414-30.553,30.551C297.738,104.967,295.5,107.206,292.738,107.206z M270.981,66.655c8.205,5.148,16.61,13.553,21.758,21.759c5.148-8.206,13.554-16.611,21.76-21.759 c-8.206-5.148-16.612-13.553-21.76-21.759C287.591,53.102,279.186,61.507,270.981,66.655z"></path> </g> <path d="M319.978,403.068h-2.829l-14.124-47.946c33.3-26.082,54.738-66.647,54.738-112.127 c0-78.501-63.865-142.366-142.367-142.366c-78.501,0-142.367,63.865-142.367,142.366c0,45.48,21.438,86.045,54.738,112.127 l-14.123,47.946h-2.829c-8.628,0-15.647,7.02-15.647,15.647v2.949c0,8.628,7.02,15.647,15.647,15.647h209.161 c8.628,0,15.648-7.019,15.648-15.647v-2.949C335.626,410.088,328.606,403.068,319.978,403.068z M83.031,242.995 c0-72.987,59.379-132.366,132.367-132.366s132.367,59.379,132.367,132.366c0,72.987-59.379,132.367-132.367,132.367 S83.031,315.982,83.031,242.995z M136.36,361.348c22.627,15.16,49.816,24.014,79.038,24.014s56.411-8.854,79.038-24.014 l12.29,41.72H124.071L136.36,361.348z M325.626,421.665c0,3.114-2.533,5.647-5.647,5.647H110.817 c-3.114,0-5.647-2.533-5.647-5.647v-2.949c0-3.114,2.533-5.647,5.647-5.647h209.161c3.114,0,5.647,2.533,5.647,5.647V421.665z"></path> </g> </g> </g></svg></span>
+                        <h3 class="category-title">Summoning & Restricted Arts</h3>
+                        <p class="category-description">Spirit contracts, beast taming, and forbidden knowledge.</p>
+                    </article>
+                </li>
+            </ul>
+        </section>
+
+        <!-- Available Courses -->
+        <!-- <section class="disciplines">
+            <h2>Available Courses</h2>
+            <ul class="cards courses-grid">
+                <li>
+                    <article class="course-card">
+                        <p class="course-number">01</p>
+                        <h3>Cosmic Magic</h3>
+                        <p class="course-category">Cosmic</p>
+                        <p>Control stars, nebulae, black holes, and celestial energy. Reserved for students
+                            possessing exceptional mana capacity.</p>
+                        <p class="course-difficulty"><span>Difficulty:</span><span>★★★★★</span></p>
+                        <span class="course-signature" aria-hidden="true">✨</span>
+                    </article>
+                </li>
+                <li>
+                    <article class="course-card">
+                        <p class="course-number">02</p>
+                        <h3>Elemental Mastery</h3>
+                        <p class="course-category">Elemental</p>
+                        <p>Fire, Water, Wind, Earth, Lightning, Ice, Nature, and Metal manipulation through
+                            advanced elemental synchronization.</p>
+                        <p class="course-difficulty"><span>Difficulty:</span><span>★★★☆☆</span></p>
+                        <span class="course-signature" aria-hidden="true">🔥</span>
+                    </article>
+                </li>
+                <li>
+                    <article class="course-card">
+                        <p class="course-number">03</p>
+                        <h3>Ancient Rune Engineering</h3>
+                        <p class="course-category">Rune Engineering</p>
+                        <p>Design magical artifacts, enchanted weapons, and self-sustaining magical machinery
+                            using forgotten runic languages.</p>
+                        <p class="course-difficulty"><span>Difficulty:</span><span>★★★★☆</span></p>
+                        <span class="course-signature" aria-hidden="true">🔧</span>
+                    </article>
+                </li>
+                <li>
+                    <article class="course-card">
+                        <p class="course-number">04</p>
+                        <h3>Spirit Summoning</h3>
+                        <p class="course-category">Spirit Summoning</p>
+                        <p>Form contracts with spirits, guardians, and mythical beasts from higher realms.</p>
+                        <p class="course-difficulty"><span>Difficulty:</span><span>★★★★☆</span></p>
+                        <span class="course-signature" aria-hidden="true">👻</span>
+                    </article>
+                </li>
+                <li>
+                    <article class="course-card">
+                        <p class="course-number">05</p>
+                        <h3>Dimensional Engineering</h3>
+                        <p class="course-category">Dimensional Engineering</p>
+                        <p>Study space manipulation, teleportation arrays, dimensional prisons, and interrealm
+                            travel.</p>
+                        <p class="course-difficulty"><span>Difficulty:</span><span>★★★★★</span></p>
+                        <span class="course-signature" aria-hidden="true">🌀</span>
+                    </article>
+                </li>
+                <li>
+                    <article class="course-card">
+                        <p class="course-number">06</p>
+                        <h3>Divine Restoration</h3>
+                        <p class="course-category">Divine</p>
+                        <p>Healing, purification, blessings, and resurrection theory.</p>
+                        <p class="course-difficulty"><span>Difficulty:</span><span>★★★☆☆</span></p>
+                        <span class="course-signature" aria-hidden="true">🕊</span>
+                    </article>
+                </li>
+                <li>
+                    <article class="course-card">
+                        <p class="course-number">07</p>
+                        <h3>Arcane Combat</h3>
+                        <p class="course-category">Combat</p>
+                        <p>Become an elite battle mage capable of defeating monsters, dragons, and ancient
+                            horrors.</p>
+                        <p class="course-difficulty"><span>Difficulty:</span><span>★★★★☆</span></p>
+                        <span class="course-signature" aria-hidden="true">⚔️</span>
+                    </article>
+                </li>
+                <li>
+                    <article class="course-card">
+                        <p class="course-number">08</p>
+                        <h3>Alchemical Sciences</h3>
+                        <p class="course-category">Alchemy</p>
+                        <p>Transmute matter, brew potent elixirs, and master the balance between creation and
+                            decay.</p>
+                        <p class="course-difficulty"><span>Difficulty:</span><span>★★★☆☆</span></p>
+                        <span class="course-signature" aria-hidden="true">⚗️</span>
+                    </article>
+                </li>
+                <li>
+                    <article class="course-card">
+                        <p class="course-number">09</p>
+                        <h3>Beast Taming</h3>
+                        <p class="course-category">Beast Taming</p>
+                        <p>Bond with, train, and ride creatures ranging from griffins to ancient leviathans.</p>
+                        <p class="course-difficulty"><span>Difficulty:</span><span>★★☆☆☆</span></p>
+                        <span class="course-signature" aria-hidden="true">🐉</span>
+                    </article>
+                </li>
+                <li>
+                    <article class="course-card">
+                        <p class="course-number">10</p>
+                        <h3>Necromancy <span class="restricted-tag">Restricted Program</span></h3>
+                        <p class="course-category">Necromancy</p>
+                        <p>The forbidden study of death, spirits of the fallen, and the boundary between life and
+                            undeath. Access requires Council approval.</p>
+                        <p class="course-difficulty"><span>Difficulty:</span><span>★★★★★</span></p>
+                        <span class="course-signature" aria-hidden="true">💀</span>
+                    </article>
+                </li>
+            </ul>
+        </section> -->
+
+        <section id="courses" class="disciplines">
+            <h2>Available Courses</h2>
+            <ul class="cards courses-grid">
+                <li>
+                    <article class="course-card">
+                        <header class="course-header">
+                            <span class="difficulty-badge">Legendary</span>
+                            <h3>Cosmic Magic</h3>
+                        </header>
+                        <p class="course-description">Control stars, nebulae, black holes, and celestial energy.
+                            Reserved for students
+                            possessing exceptional mana capacity.</p>
+                        <footer class="course-footer">
+                            <p class="course-difficulty"><span>Difficulty:</span><span>★★★★★</span></p>
+                            <a href="" class="btn">Explore Course</a>
+                        </footer>
+                    </article>
+                </li>
+                <li>
+                    <article class="course-card">
+                        <header class="course-header">
+                            <span class="difficulty-badge">Advanced</span>
+                            <h3>Elemental Mastery</h3>
+                        </header>
+                        <p class="course-description">Fire, Water, Wind, Earth, Lightning, Ice, Nature, and Metal
+                            manipulation through
+                            advanced elemental synchronization.</p>
+                        <footer class="course-footer">
+                            <p class="course-difficulty"><span>Difficulty:</span><span>★★★☆☆</span></p>
+                            <a href="" class="btn">Explore Course</a>
+                        </footer>
+                    </article>
+                </li>
+                <li>
+                    <article class="course-card">
+                        <header class="course-header">
+                            <span class="difficulty-badge">Master</span>
+                            <h3>Ancient Rune Engineering</h3>
+                        </header>
+                        <p class="course-description">Design magical artifacts, enchanted weapons, and self-sustaining
+                            magical machinery
+                            using forgotten runic languages.</p>
+                        <footer class="course-footer">
+                            <p class="course-difficulty"><span>Difficulty:</span><span>★★★★☆</span></p>
+                            <a href="" class="btn">Explore Course</a>
+                        </footer>
+                    </article>
+                </li>
+                <li>
+                    <article class="course-card">
+                        <header class="course-header">
+                            <span class="difficulty-badge">Master</span>
+                            <h3>Spirit Summoning</h3>
+                        </header>
+                        <p class="course-description">Form contracts with spirits, guardians, and mythical beasts from
+                            higher realms.</p>
+                        <footer class="course-footer">
+                            <p class="course-difficulty"><span>Difficulty:</span><span>★★★★☆</span></p>
+                            <a href="" class="btn">Explore Course</a>
+                        </footer>
+                    </article>
+                </li>
+                <li>
+                    <article class="course-card">
+                        <header class="course-header">
+                            <span class="difficulty-badge">Legendary</span>
+                            <h3>Dimensional Engineering</h3>
+                        </header>
+                        <p class="course-description">Study space manipulation, teleportation arrays, dimensional
+                            prisons, and interrealm
+                            travel.</p>
+                        <footer class="course-footer">
+                            <p class="course-difficulty"><span>Difficulty:</span><span>★★★★★</span></p>
+                            <a href="" class="btn">Explore Course</a>
+                        </footer>
+                    </article>
+                </li>
+                <li>
+                    <article class="course-card">
+                        <header class="course-header">
+                            <span class="difficulty-badge">Advanced</span>
+                            <h3>Divine Restoration</h3>
+                        </header>
+                        <p class="course-description">Healing, purification, blessings, and resurrection theory.</p>
+                        <footer class="course-footer">
+                            <p class="course-difficulty"><span>Difficulty:</span><span>★★★☆☆</span></p>
+                            <a href="" class="btn">Explore Course</a>
+                        </footer>
+                    </article>
+                </li>
+                <li>
+                    <article class="course-card">
+                        <header class="course-header">
+                            <span class="difficulty-badge">Master</span>
+                            <h3>Arcane Combat</h3>
+                        </header>
+                        <p class="course-description">Become an elite battle mage capable of defeating monsters,
+                            dragons, and ancient
+                            horrors.</p>
+                        <footer class="course-footer">
+                            <p class="course-difficulty"><span>Difficulty:</span><span>★★★★☆</span></p>
+                            <a href="" class="btn">Explore Course</a>
+                        </footer>
+                    </article>
+                </li>
+                <li>
+                    <article class="course-card">
+                        <header class="course-header">
+                            <span class="difficulty-badge">Advanced</span>
+                            <h3>Alchemical Sciences</h3>
+                        </header>
+                        <p class="course-description">Transmute matter, brew potent elixirs, and master the balance
+                            between creation and
+                            decay.</p>
+                        <footer class="course-footer">
+                            <p class="course-difficulty"><span>Difficulty:</span><span>★★★☆☆</span></p>
+                            <a href="" class="btn">Explore Course</a>
+                        </footer>
+                    </article>
+                </li>
+                <li>
+                    <article class="course-card">
+                        <header class="course-header">
+                            <span class="difficulty-badge">Apprentice</span>
+                            <h3>Beast Taming</h3>
+                        </header>
+                        <p class="course-description">Bond with, train, and ride creatures ranging from griffins to
+                            ancient leviathans.</p>
+                        <footer class="course-footer">
+                            <p class="course-difficulty"><span>Difficulty:</span><span>★★☆☆☆</span></p>
+                            <a href="" class="btn">Explore Course</a>
+                        </footer>
+                    </article>
+                </li>
+                <li>
+                    <article class="course-card">
+                        <header class="course-header">
+                            <span class="difficulty-badge">Legendary</span>
+                            <h3>Necromancy <span class="restricted-tag">Restricted Program</span></h3>
+                        </header>
+                        <p class="course-description">The forbidden study of death, spirits of the fallen, and the
+                            boundary between life and
+                            undeath. Access requires Council approval.</p>
+                        <footer class="course-footer">
+                            <p class="course-difficulty"><span>Difficulty:</span><span>★★★★★</span></p>
+                            <a href="" class="btn">Explore Course</a>
+                        </footer>
+                    </article>
+                </li>
+            </ul>
+        </section>
+
+        <!-- Student Progression Roadmap -->
+        <section class="roadmap">
+            <h2>Student Progression Roadmap</h2>
+            <ol class="roadmap-list">
+                <li class="roadmap-step">
+                    <p class="roadmap-year">First Year</p>
+                    <h3 class="roadmap-stage">Awakening</h3>
+                    <p class="roadmap-description">Students discover their affinity and take foundational courses
+                        across all categories.</p>
+                </li>
+                <li class="roadmap-step">
+                    <p class="roadmap-year">Second Year</p>
+                    <h3 class="roadmap-stage">Specialization</h3>
+                    <p class="roadmap-description">Students choose a primary discipline and begin focused training
+                        under a Faculty mentor.</p>
+                </li>
+                <li class="roadmap-step">
+                    <p class="roadmap-year">Third Year</p>
+                    <h3 class="roadmap-stage">Trial by Fire</h3>
+                    <p class="roadmap-description">Students undergo field assignments across real realms, applying
+                        magic under supervision.</p>
+                </li>
+                <li class="roadmap-step">
+                    <p class="roadmap-year">Fourth Year</p>
+                    <h3 class="roadmap-stage">Mastery & Legacy</h3>
+                    <p class="roadmap-description">Final-year students complete a Signature Work, an original
+                        spell, invention, or feat that becomes part of academy history.</p>
+                </li>
+            </ol>
+        </section>
+
+        <!-- Weekly Schedule -->
+        <section class="schedule">
+            <h2>Weekly Schedule</h2>
+            <table class="schedule-table">
+                <caption>Sample weekly timetable for first-year students</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Day</th>
+                        <th scope="col">Morning</th>
+                        <th scope="col">Afternoon</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">Monday</th>
+                        <td>Elemental Magic</td>
+                        <td>Rune Engineering</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Tuesday</th>
+                        <td>Cosmic Magic</td>
+                        <td>Arcane Combat</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Wednesday</th>
+                        <td>Spirit Summoning</td>
+                        <td>Divine Restoration</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Thursday</th>
+                        <td>Dimensional Engineering</td>
+                        <td>Monster Studies</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Friday</th>
+                        <td>Ancient Languages</td>
+                        <td>Practical Combat</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Graduation Requirements -->
+        <section class="graduation">
+            <h2>Graduation Requirements</h2>
+            <ul class="checklist">
+                <li>Complete all four core categories with a passing rank.</li>
+                <li>Submit a Signature Work in your chosen discipline.</li>
+                <li>Survive (and pass) the Trial by Fire field assignment.</li>
+                <li>Maintain Honor Code standing for all four years.</li>
+                <li>Present your final project before the Council of Elders.</li>
+            </ul>
+        </section>
+
+        <!-- Call to Action -->
+        <section class="cta">
+            <div class="cta-content">
+                <h2>Every Legend Was Once a Student</h2>
+                <p>Whether your destiny lies in elemental mastery, divine healing,
+                    dimensional exploration, or cosmic warfare, your journey begins the moment you
+                    apply.
+                </p>
+                <a href="admission.html#application" class="btn navigation-btn">Begin Your Journey</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- footer -->
+    <footer>
+        <div class="footer-top">
+            <section class="brand">
+                <a href="home.html" class="brand-name"><img src="images/logo.png" alt="Aetherion Grand Academy"></a>
+                <p>Aetherion Grand Academy</p>
+            </section>
+            <nav class="footer-nav">
+                <h2>Quick Links</h2>
+                <ul>
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="courses.html">Courses</a></li>
+                    <li><a href="faculty.html">Faculty</a></li>
+                    <li><a href="admission.html">Admissions</a></li>
+                </ul>
+            </nav>
+            <address class="contact">
+                <h2>Contact</h2>
+                <p>Floating Continent of Asteris, Beyond the Seventh Sky</p>
+                <p><a href="mailto:admission@aetherion.ac">admission@aetherion.ac</a></p>
+                <p><a href="tel:+999777777">+999(MAGIC)777-777</a></p>
+            </address>
+        </div>
+        <div class="footer-bottom">
+            <p>©70,348 Years of Aetherion Grand Academy. All Realms Reserved.</p>
+        </div>
+    </footer>
+</body>
+
+</html>

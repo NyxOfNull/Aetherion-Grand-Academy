@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faculty & Students | Aetherion Grand Academy</title>
+
+    <!-- google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- style sheet -->
+    <link rel="stylesheet" href="style.css">
+
+
+        <style>
+        .hero {
+            background:
+                linear-gradient(rgba(10, 17, 36, .80),
+                    rgba(10, 17, 36, .85)),
+                url(images/faculty_hero.png);
+
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- page header -->
+    <header class="page-header">
+        <!-- logo -->
+        <a href="home.html" class="logo-anchor"><img class="logo" src="images/logo.png" alt="Aetherion Grand Academy"><div><span>Aetherion</span><small>Grand Academy</small></div></a>
+
+        <!-- navigation -->
+        <nav>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="courses.html">Courses</a></li>
+                <li><a href="faculty.html" aria-current="page">Faculty & Students</a></li>
+                <li><a href="admission.html">Admissions</a></li>
+            </ul>
+        </nav>
+
+        <!-- call to action button -->
+        <a href="admission.html" class="btn btn-primary">Apply Now</a>
+    </header>
+
+    <!-- main content -->
+    <main>
+        <!-- Hero -->
+        <section class="hero">
+            <header>
+                <p class="eyebrow-tag">The Legends Who Teach, The Legends Who Learn</p>
+                <h1>Faculty & Students</h1>
+                <p class="sub-title">Who Will Teach You, and Who Came Before You?</p>
+            </header>
+            <p class="body-text">These are the strongest beings alive, and the students destined to
+                surpass them.</p>
+        </section>
+
+        <!-- Meet the Headmaster -->
+        <section class="headmaster-section">
+            <h2>Meet the Headmaster</h2>
+            <article class="headmaster">
+                <div class="headmaster-info">
+                    <p class="headmaster-title">The Star Sovereign</p>
+                    <h3 class="headmaster-name">Headmaster Caelus Aetherion</h3>
+                    <dl class="headmaster-facts">
+                        <div>
+                            <dt>Age</dt>
+                            <dd>Unknown, Estimated over 300,000 years</dd>
+                        </div>
+                        <div>
+                            <dt>Race</dt>
+                            <dd>Primordial Celestial</dd>
+                        </div>
+                        <div>
+                            <dt>Specialty</dt>
+                            <dd>Creation Magic, Cosmic Manipulation, Reality Weaving</dd>
+                        </div>
+                    </dl>
+                    <p class="headmaster-description">The founder and eternal headmaster of Aetherion Grand
+                        Academy. Legends claim Caelus witnessed the birth of galaxies and personally taught the
+                        first civilizations how to wield magic. He possesses absolute authority over space, time,
+                        gravity, and creation itself. Despite his unimaginable power, he spends most of his time
+                        quietly teaching first-year students.</p>
+                    <blockquote class="headmaster-quote">
+                        <p>"Power without understanding is just noise. I did not build this academy to
+                            create weapons. I built it to create minds."</p>
+                    </blockquote>
+                    <p class="fun-fact"><span class="fun-fact-label">Fun Fact:</span> His staff contains a
+                        compressed galaxy.</p>
+                </div>
+            </article>
+        </section>
+
+        <!-- Faculty Grid -->
+        <section class="faculty">
+            <h2>Faculty</h2>
+            <ul class="cards faculty-grid">
+                <li>
+                    <article class="faculty-card">
+                        <p class="faculty-title">The Phoenix Queen</p>
+                        <h3 class="faculty-name">Professor Seraphina Solis</h3>
+                        <p class="faculty-meta"><span>High Elf</span> · <span>812 years</span></p>
+                        <p class="faculty-specialty">Fire Magic, Solar Magic, Phoenix Summoning</p>
+                        <p class="faculty-description">An undefeated champion of the World Mage Tournament for
+                            eight consecutive centuries. Her flames can burn concepts rather than matter,
+                            erasing curses, corruption, and even memories of pain.</p>
+                        <p class="faculty-spell"><span>Signature Spell:</span> Dawnfire Rebirth</p>
+                        <blockquote class="faculty-quote">
+                            <p>"Fire does not destroy. It decides what deserves to remain."</p>
+                        </blockquote>
+                        <span class="faculty-emblem" aria-hidden="true">🔥</span>
+                    </article>
+                </li>
+                <li>
+                    <article class="faculty-card">
+                        <p class="faculty-title">Master of Dimensions</p>
+                        <h3 class="faculty-name">Professor Orion Nightveil</h3>
+                        <p class="faculty-meta"><span>Human</span> · <span>214 years</span></p>
+                        <p class="faculty-specialty">Teleportation, Space Manipulation, Barrier Magic</p>
+                        <p class="faculty-description">The greatest dimensional engineer ever recorded. He once
+                            connected two planets with a single portal for a graduation ceremony, and has
+                            never repeated the feat since, calling it "unnecessary showing off."</p>
+                        <p class="faculty-spell"><span>Signature Spell:</span> Infinite Corridor</p>
+                        <blockquote class="faculty-quote">
+                            <p>"Distance is an opinion. I simply disagree with it."</p>
+                        </blockquote>
+                        <span class="faculty-emblem" aria-hidden="true">🌀</span>
+                    </article>
+                </li>
+                <li>
+                    <article class="faculty-card">
+                        <p class="faculty-title">The Shadow Monarch</p>
+                        <h3 class="faculty-name">Professor Umbra Noctis</h3>
+                        <p class="faculty-meta"><span>Demon</span> · <span>4,102 years</span></p>
+                        <p class="faculty-specialty">Shadow Magic, Illusions, Stealth</p>
+                        <p class="faculty-description">Former commander of the Demon King's Royal Army before
+                            becoming one of the academy's most respected professors. Believes darkness itself
+                            is neither evil nor good, only a tool, like fire or steel.</p>
+                        <p class="faculty-spell"><span>Signature Spell:</span> Umbral Veil</p>
+                        <blockquote class="faculty-quote">
+                            <p>"You fear the dark because you have never learned to see in it."</p>
+                        </blockquote>
+                        <span class="faculty-emblem" aria-hidden="true">🌑</span>
+                    </article>
+                </li>
+                <li>
+                    <article class="faculty-card">
+                        <p class="faculty-title">Guardian of Spirits</p>
+                        <h3 class="faculty-name">Professor Lysandra Moonwhisper</h3>
+                        <p class="faculty-meta"><span>Spirit</span> · <span>Pre-dates written history</span></p>
+                        <p class="faculty-specialty">Healing, Nature Magic, Spirit Contracts</p>
+                        <p class="faculty-description">Can communicate with every living soul on the planet.
+                            Students often say flowers bloom wherever she walks, and that wounded creatures
+                            find their way to her classroom on their own.</p>
+                        <p class="faculty-spell"><span>Signature Spell:</span> Verdant Communion</p>
+                        <blockquote class="faculty-quote">
+                            <p>"Every soul speaks. Most of you have simply forgotten how to listen."</p>
+                        </blockquote>
+                        <span class="faculty-emblem" aria-hidden="true">🌿</span>
+                    </article>
+                </li>
+            </ul>
+        </section>
+
+        <!-- Hall of Heroes / Top Students -->
+        <section class="students">
+            <h2>Hall of Heroes</h2>
+            <ul class="cards students-grid">
+                <li>
+                    <article class="student-card">
+                        <p class="student-title">Hero of the Northern Kingdom</p>
+                        <h3 class="student-name">Aiden Stormheart</h3>
+                        <p class="student-meta"><span>Human</span> · <span>Fourth Year</span></p>
+                        <p class="student-specialty">Lightning Magic, Sword Magic</p>
+                        <p class="student-description">Already recognized as one of the youngest heroes in
+                            recorded history after defeating the Leviathan of Frostfall. Expected to become
+                            the next Supreme Mage.</p>
+                        <p class="student-weapon"><span>Weapon:</span> Stormcaller, a lightning-forged longsword</p>
+                        <p class="student-goal"><span>Goal:</span> To be remembered not as a hero, but as proof
+                            that anyone can become one.</p>
+                        <p class="student-trivia">Trivia: Has never lost a duel on academy grounds.</p>
+                    </article>
+                </li>
+                <li>
+                    <article class="student-card">
+                        <p class="student-title">The Heavenly Prodigy</p>
+                        <h3 class="student-name">Elara Celestine</h3>
+                        <p class="student-meta"><span>Angel</span> · <span>Third Year</span></p>
+                        <p class="student-specialty">Light Magic, Gravity Magic</p>
+                        <p class="student-description">Achieved perfect scores in every magical discipline
+                            offered at the academy. Can cast over 700 spells without chanting.</p>
+                        <p class="student-weapon"><span>Weapon:</span> Halo Ring, a gravity-anchor artifact</p>
+                        <p class="student-goal"><span>Goal:</span> To prove that perfection is a discipline, not
+                            a birthright.</p>
+                        <p class="student-trivia">Trivia: Has never needed a second attempt at any exam.</p>
+                    </article>
+                </li>
+                <li>
+                    <article class="student-card">
+                        <p class="student-title">The Crimson Dragon</p>
+                        <h3 class="student-name">Kael Drakonis</h3>
+                        <p class="student-meta"><span>Dragonkin</span> · <span>Fourth Year</span></p>
+                        <p class="student-specialty">Dragon Magic, Flame Breath</p>
+                        <p class="student-description">Born from one of the oldest dragon clans in existence.
+                            His physical strength alone rivals high-level monsters before he ever uses magic.</p>
+                        <p class="student-weapon"><span>Weapon:</span> None needed, his own claws and flame</p>
+                        <p class="student-goal"><span>Goal:</span> To restore honor to a clan that many believe
+                            has grown too complacent.</p>
+                        <p class="student-trivia">Trivia: Can shift between human and dragon form mid-sentence.</p>
+                    </article>
+                </li>
+                <li>
+                    <article class="student-card">
+                        <p class="student-title">Mistress of the Abyss</p>
+                        <h3 class="student-name">Nyra Voidwalker</h3>
+                        <p class="student-meta"><span>Half Spirit</span> · <span>Second Year</span></p>
+                        <p class="student-specialty">Void Magic, Dimensional Travel</p>
+                        <p class="student-description">Discovered a previously unknown magical dimension during
+                            her second year. Considered one of the greatest researchers in academy history
+                            despite her age.</p>
+                        <p class="student-weapon"><span>Weapon:</span> The Hollow Compass, a relic that points
+                            toward the unknown</p>
+                        <p class="student-goal"><span>Goal:</span> To map every dimension that has ever existed
+                           , and a few that shouldn't.</p>
+                        <p class="student-trivia">Trivia: Occasionally forgets which dimension she's currently
+                            in.</p>
+                    </article>
+                </li>
+            </ul>
+        </section>
+
+        <!-- Legendary Alumni -->
+        <section class="legends">
+            <h2>Legendary Alumni</h2>
+            <ul class="cards legends-grid">
+                <li>
+                    <article id="valerius" class="legend-card">
+                        <span class="legend-role">Hero</span>
+                        <h3 class="legend-name">Sir Leon Valerius</h3>
+                        <p class="legend-hook">The first graduate to unite the Seven Kingdoms and defeat the
+                            Titan Emperor.</p>
+                        <p class="legend-note">Legacy Note: His sword is displayed in the Grand Hall, still
+                            warm to the touch.</p>
+                    </article>
+                </li>
+                <!-- <li>
+                    <article class="legend-card">
+                        <span class="legend-role">Demon King</span>
+                        <h3 class="legend-name">Azrakh the Eternal</h3>
+                        <p class="legend-hook">Once an honor student at Aetherion Grand Academy. Contrary to
+                            popular belief, he was never expelled, the academy believes knowledge itself is
+                            neutral, and every student chooses how to use it.</p>
+                        <p class="legend-note">Legacy Note: His portrait still hangs proudly within the Hall of
+                            Alumni.</p>
+                    </article>
+                </li> -->
+                <li>
+                    <article id="selene" class="legend-card">
+                        <span class="legend-role">Goddess</span>
+                        <h3 class="legend-name">Selene Astra</h3>
+                        <p class="legend-class">Class 4021</p>
+                        <p class="legend-hook">Ascended to godhood after discovering the Celestial Path during
+                            independent research.</p>
+                        <p class="legend-note">Legacy Note: Her old dorm room has never been reassigned to
+                            another student.</p>
+                    </article>
+                </li>
+                <li>
+                    <article id="dragon" class="legend-card">
+                        <span class="legend-role">Dragon Emperor</span>
+                        <h3 class="legend-name">Vaerix Emberclaw</h3>
+                        <p class="legend-hook">United all dragon clans under one banner after graduating top of
+                            his class in Dragon Magic.</p>
+                        <p class="legend-note">Legacy Note: Still returns every century to give a single guest
+                            lecture.</p>
+                    </article>
+                </li>
+                <li>
+                    <article id="inventor" class="legend-card">
+                        <span class="legend-role">Great Inventor</span>
+                        <h3 class="legend-name">Magnus Ironforge</h3>
+                        <p class="legend-hook">Invented the magical railways connecting dozens of worlds,
+                            revolutionizing travel across the Infinite Realms.</p>
+                        <p class="legend-note">Legacy Note: Every railway station bears his personal sigil.</p>
+                    </article>
+                </li>
+            </ul>
+        </section>
+
+        <!-- Academy Philosophy -->
+        <section class="philosophy">
+            <h2>Our Philosophy</h2>
+            <p class="body-text">Aetherion Grand Academy does not ask where you came from. It does
+                not ask what you are. It asks only what you are willing to become. Heroes and
+                demon kings have shared the same classrooms, the same meals, the same lessons
+               , because knowledge, given freely and without judgment, is the one force that
+                never turns to evil on its own.</p>
+        </section>
+    </main>
+
+    <!-- footer -->
+    <footer>
+        <div class="footer-top">
+            <section class="brand">
+                <a href="home.html" class="brand-name"><img src="images/logo.png" alt="Aetherion Grand Academy"></a>
+                <p>Aetherion Grand Academy</p>
+            </section>
+            <nav class="footer-nav">
+                <h2>Quick Links</h2>
+                <ul>
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="courses.html">Courses</a></li>
+                    <li><a href="faculty.html">Faculty</a></li>
+                    <li><a href="admission.html">Admissions</a></li>
+                </ul>
+            </nav>
+            <address class="contact">
+                <h2>Contact</h2>
+                <p>Floating Continent of Asteris, Beyond the Seventh Sky</p>
+                <p><a href="mailto:admission@aetherion.ac">admission@aetherion.ac</a></p>
+                <p><a href="tel:+999777777">+999(MAGIC)777-777</a></p>
+            </address>
+        </div>
+        <div class="footer-bottom">
+            <p>©70,348 Years of Aetherion Grand Academy. All Realms Reserved.</p>
+        </div>
+    </footer>
+</body>
+
+</html>

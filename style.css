@@ -1,0 +1,1977 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Font Settings */
+/* Body text */
+body {
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+}
+
+/* Main headings */
+h1,
+h2,
+h3 {
+    font-family: "Cinzel", serif;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+}
+
+/* Navigation */
+.page-header nav a {
+    font-family: "Inter", sans-serif;
+    font-weight: 500;
+}
+
+/* Buttons */
+.btn {
+    font-family: "Inter", sans-serif;
+    font-weight: 600;
+}
+
+/* Academy logo text */
+.logo {
+    font-family: "Cinzel", serif;
+    font-weight: 700;
+}
+/* font settinfs end */
+
+/* Main Page Header/Navbar */
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #0A1124;  
+    position: sticky;
+    top: 0;
+
+    z-index: 1000;
+}
+
+/* Logo */
+.page-header .logo-anchor {
+    display: flex;
+    align-items: center;
+    width: 10em;
+    height: auto;
+    margin-left: 2em;
+
+    color: #D4AF37;
+    text-decoration: none;  
+}
+
+
+.page-header .logo-anchor div {
+    display: flex;
+    flex-direction: column;
+    margin-left: 0.5em;
+}
+
+.logo {
+    width: 3em;
+    height: auto;
+    padding: 0.5em 0;
+}
+
+/* Navigation */
+.page-header nav {
+    flex: 1;
+    margin-left: 6em;
+    margin-right: 6em;
+}
+
+.page-header nav ul{ 
+    display: flex;
+    list-style: none;
+    justify-content: space-around;
+}
+
+.page-header nav ul li {
+    margin-right: 2em;
+}
+
+.page-header nav a {
+    position: relative;
+    text-decoration: none;
+    font-size: 1.1em;
+    font-weight: bold;
+
+    color: rgba(245, 230, 200, 0.75);
+    /* color: #D0C5B5; */
+}
+
+.page-header nav a::after {
+    position: absolute;
+    content: '';
+    width: 0;
+    height: 2px;
+    left: 0;
+    bottom: -4px;
+    background-color: #E2C382;
+    transition: width 0.3s ease;
+}
+
+.page-header nav a:hover{
+    color: #E2C382;
+}
+
+.page-header nav a:hover::after,
+.page-header nav a[aria-current="page"]::after {
+    width: 100%;
+}
+
+/* Call to Action in Navbar */
+.page-header .btn{
+    margin-right: 2em;
+}
+
+/* Button Default */
+.btn {
+    padding: 0.5em 1em;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+
+    text-decoration: none;
+}
+
+/* Primary Button */
+.btn-primary {
+    transition: transform 0.3s ease;
+}
+
+.btn-primary {
+    display: block;
+    width: fit-content;
+    margin: 2em auto 2em;  /* top, horizontal, bottom */
+    /* background-color: transparent;   */
+    background-color: #E2C382;
+    /* color: #E2C382; */
+    color: #3F2E00;
+    border: 2px solid #E2C382;
+
+    transition: background-color 0.4s ease-in-out,
+                color 0.4s ease-in-out,
+                content 0.4s ease-in-out;
+}
+
+.btn-primary::after {
+    content: " →";
+    opacity: 0;
+    margin-left: -0.5rem;
+
+    transition: opacity 0.4s ease-in-out,
+                margin-left 0.4s ease-in-out;
+}
+
+.btn-primary:hover::after {
+    opacity: 1;
+    margin-left: 0.5rem;
+}
+
+.btn-primary:hover {
+    background-color: #E2C382;
+    color: #1D263C;
+}
+
+
+
+
+
+
+/* Secondary Button */
+.btn-secondary {
+    display: block;
+    width: fit-content;
+    margin: 2em auto 2em;
+    background-color: transparent;
+    color: #E2C382;
+    border: 2px solid #E2C382;
+
+    transition: transform 0.5s ease
+}
+
+.btn-secondary:hover {
+    transform: translateY(-3px);
+}
+
+
+/* Hero Section Start */
+
+.hero {
+    background-color: #1D263C;
+    max-width: 100vw;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 0 2em;
+
+    gap: 2em;
+    /* color: #E2C382; */
+
+    .body-text {
+        color: #C9C5B5;
+        /* font-size: 1.2em; */
+        max-width: 80ch;
+        font-weight: 100;
+    }
+}
+
+.hero header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1em;
+
+    .sub-title {
+        color: #E2C382;
+        font-style: italic;
+        font-weight: lighter;
+    }
+}
+
+h1 {
+    color: white;
+    /* font-size: 3em;  */
+    font-size: clamp(3rem, 4vw, 5rem);
+    letter-spacing: 0.1em;
+}
+
+.hero .eyebrow-tag {
+    color: #E2C382;
+    font-size: 1em;
+    font-weight: lighter;
+}
+
+.hero .hero-actions {
+    display: flex;
+    gap: 2em;
+}
+
+/* Hero Section End */
+
+/* Welcome Section Start */
+
+.welcome {
+    background-color: #060E20;
+    color: #E2C382;
+    display: flex;
+    max-width: 100vw;
+    height: 80vh;
+
+    /* padding: 4em 0; */
+    justify-content: center;
+    align-items: center;
+    text-align: left;
+    
+    gap: 4em;
+}
+
+.welcome-content {
+    flex: 3;
+    padding-left: 6em;
+    display: flex;
+    flex-direction: column;
+    gap: 2em;   
+}
+
+.section-tagline {
+    color: #99906B;
+}
+
+.welcome-content p {
+    color: #CAC0B1;
+}
+
+.welcome-content > p:last-child {
+    border-left: 4px solid #E2C382;
+    padding-left: 1em;
+    color: white;
+}
+
+.welcome-image{
+    /* display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid #E2C382;
+    border-radius: 4em;
+    padding-right: 6em;
+    width: 40vw; */
+
+    flex: 2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding-right: 6em;
+}
+
+.welcome-img {
+    width: 100%;
+    height: auto;
+    display: block;
+    max-width: 520px;
+    border-radius: 2em;
+    border: 2px solid #E2C382;
+
+      /* border-radius: 10px; */
+  /* box-shadow: X-offset Y-offset Blur-radius Spread-radius Color */
+  box-shadow: 0 0 15px 1px #E2C382;
+
+}
+/* welcome section end */
+
+
+
+/* Why Chooose Aetherion / Features Section Start */
+
+.features {
+    background-color: #0B1326;
+    max-width: 100vw;
+    height: 90vh;
+    text-align: center;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1em;
+}
+
+.features > header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1em;
+}
+
+.features-grid {
+    /* flex: 1; */
+    width: 100%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 4em;
+    padding: 3em 0;
+}
+
+.features h2 {
+    font-size: 2.5em;
+    color: white;
+    padding-top: 3em;
+}
+
+.features-grid li {
+    list-style: none;
+    background-color: #131B2E;
+    padding: 1em 2em;
+    border: 1px solid #E2C382;
+    border-radius: 1em;
+    width: 18em;
+
+    height: 100%;
+
+    transition: transform 0.3s ease, 
+                border-color 0.3s ease, 
+                box-shadow 0.3s ease;
+}
+
+.features-grid li:hover {
+    transform: translateY(-6px);
+    border-color: #E2C382;
+    box-shadow: 0 12px 30px rgba(226,195,130,.18);
+}
+
+.feature-card {
+    display: flex;
+    flex-direction: column;
+    /* align-items: center; */
+    /* gap: 0.5em; */
+
+    height: 14em;
+}
+
+.feature-card header {
+    flex: 1;
+
+    display: flex;
+    flex-direction: column;
+    /* align-items: center; */
+    /* gap: 1em;    */
+
+    text-align: start;
+    justify-content: flex-start;
+}
+
+.feature-card .feature-icon {
+    text-align: start;
+    font-size: 2.5em;
+    color: #E2C382;
+    flex: 0.6;
+    width: 1.3em;
+}
+
+.feature-card .feature-title {
+    font-size: 1em;
+    /* font-weight: bold; */
+    color: #E2C382;
+    flex: 0.4;
+}
+
+.feature-card .feature-description {
+    color: #CAC0B1;
+    flex: 1;
+    font-size: 0.9em;
+    line-height: 1.7em;
+    text-align: left;
+}
+
+/* Why Chooose Aetherion / Features Section End */
+
+/* Disciplines / Courses Section Start */
+
+/* .disciplines {
+    background-color: #060E20;
+    max-width: 100vw;
+    height: 90vh;
+}
+
+.disciplines > h2 {
+    padding-left: 4em;
+    font-size: 2.5em;
+    color: white;
+    padding-top: 2em;
+}
+
+.courses-grid {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 4em;
+    padding: 3em 0;
+}
+
+.course-card {
+    list-style: none;
+    background-color: #131B2E;
+    padding: 1em 2em;
+    border: 0.5px solid white;
+    border-radius: 1em;
+    width: 18em;
+
+    height: 100%;   
+}
+
+.course-card h3 {
+    font-size: 1.2em;
+    color: #E2C382;
+    padding-bottom: 0.5em;
+}
+
+.course-card p {
+    color: #CAC0B1;
+    font-size: 0.9em;
+    line-height: 1.7em;
+    text-align: left;
+}
+
+.course-card .course-difficulty {
+    color: #CAC0B1;
+    font-size: 0.8em;
+    font-style: italic;
+}
+
+.course-card .course-difficuly span:last-child {
+    color: #beb5a3;
+    font-weight: bold;
+} */
+
+
+/* Home Page Featured Disciplines Start */
+
+
+/* .disciplines .course-header {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5em;
+    margin-bottom: 0.75em;
+}
+
+.difficulty-badge {
+    display: inline-block;
+    padding: 0.25em 0.9em;
+    border: 1px solid #E2C382;
+    border-radius: 2em;
+    color: #E2C382;
+    font-size: 0.75em;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+}
+
+.course-description {
+    color: #CAC0B1;
+    font-size: 0.9em;
+    line-height: 1.7em;
+    text-align: left;
+}
+
+.course-footer {
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+    margin-top: 1.5em;
+}
+
+.course-btn-primary {
+    align-self: flex-start;
+    background-color: transparent;
+    color: #E2C382;
+    border: 1px solid #E2C382;
+}
+
+.course-footer .btn:hover {
+    background-color: #E2C382;
+    color: #1D263C;
+}
+
+.disciplines > .btn {
+    display: block;
+    width: fit-content;
+    margin: 2em auto 0;
+    background-color: transparent;
+    color: #E2C382;
+    border: 2px solid #E2C382;
+}
+
+.disciplines > .btn:hover {
+    background-color: #E2C382;
+    color: #1D263C;
+} */
+
+/* .disciplines {
+    background-color: #060E20;
+    max-width: 100vw;
+    max-height: fit-content ;
+    padding: 5em 0;
+}
+
+.courses-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 3em;
+    max-width: 100%;
+    padding: 3em 4em;
+}
+
+.courses-grid > li {
+    list-style: none;
+    background-color: #131B2E;
+    border: 1px solid #E2C382;
+    border-radius: 1em;
+    padding: 1.5em 2em;
+
+    display: flex;
+    flex-direction: column;
+}
+
+.course-card {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.course-header {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5em;
+    margin-bottom: 0.75em;
+}
+
+.difficulty-badge {
+    display: inline-block;
+    padding: 0.25em 0.9em;
+    border: 1px solid #E2C382;
+    border-radius: 2em;
+    color: #E2C382;
+    font-size: 0.75em;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+}
+
+.course-description {
+    color: #CAC0B1;
+    font-size: 0.9em;
+    line-height: 1.7em;
+    text-align: left;
+}
+
+.course-footer {
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+    margin-top: auto;
+    padding-top: 1.5em;
+}
+
+.course-footer .btn {
+    align-self: flex-start;
+    background-color: transparent;
+    color: #E2C382;
+    border: 1px solid #E2C382;
+}
+
+.course-footer .btn:hover {
+    background-color: #E2C382;
+    color: #1D263C;
+}
+
+.disciplines > .btn {
+    display: block;
+    width: fit-content;
+    margin: 2em auto 0;
+    background-color: transparent;
+    color: #E2C382;
+    border: 2px solid #E2C382;
+}
+
+.disciplines > .btn:hover {
+    background-color: #E2C382;
+    color: #1D263C;
+} */
+
+.disciplines {
+    background-color: #060E20;
+    max-width: 100vw;
+    max-height: fit-content ;
+    padding: 1em 0;
+}
+
+.disciplines > h2 {
+    padding-left: 2em;
+    font-size: 2.5em;
+    color: white;
+    padding-top: 2em;
+}
+
+.courses-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 3em;
+    max-width: 100%;
+    padding: 3em 5em;
+}
+
+.courses-grid > li {
+    list-style: none;
+    padding: 1.5em 2em;
+    background-color: #131B2E;
+    border: 1px solid #E2C382;
+    border-radius: 1em;
+
+    transition: transform 0.3s ease, 
+                border-color 0.3s ease, 
+                box-shadow 0.3s ease;
+
+}
+
+.course-card {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.courses-grid > li:hover {
+    transform: translateY(-6px);
+    border-color: #E2C382;
+    box-shadow: 0 12px 30px rgba(226,195,130,.18);
+}
+
+.course-card .course-header {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+    gap: 0.5em;
+    margin-bottom: 0.75em;
+}
+
+.difficulty-badge {
+    display: inline-block;
+    background-color: #E2C382;
+    color: #1D263C; 
+    padding: 0.25em 0.9em;
+    border-radius: 2em;
+    font-size: 0.75em;
+    font-weight: 600;
+    letter-spacing: 0.15em;
+}
+
+.course-header > h3 {
+    font-size: 1.2em;
+    color: #E2C382;
+}
+
+.course-card .course-description {
+    color: #CAC0B1;
+    font-size: 0.9em;
+    line-height: 1.7em;
+    text-align: left;
+}
+
+.course-footer {
+    display: flex;
+    /* flex-direction: column; */
+    justify-content: space-between;
+    align-items: center;
+    gap: 1em;
+    margin-top: auto;
+    padding-top: 1.5em;
+}
+
+.course-footer .course-difficulty {
+    color: #CAC0B1;
+    font-size: 0.8em;
+    font-style: italic;
+}
+
+.course-footer .course-difficulty span:last-child {
+    color: #E2C382;
+    /* font-weight: bold; */
+}
+
+.course-footer .btn {
+    background-color: transparent;
+    color: #E2C382;
+    border: 1px solid #E2C382;
+
+    transition: background-color 0.4s ease-in-out,
+                color 0.4s ease-in-out;
+}
+
+.course-footer .btn:hover {
+    background-color: #E2C382;
+    color: #1D263C;
+}
+
+.navigation-btn {
+    display: block;
+    width: fit-content;
+    margin: 2em auto 2em;  /* top, horizontal, bottom */
+    background-color: transparent;  
+    color: #E2C382;
+    border: 2px solid #E2C382;
+
+    transition: background-color 0.4s ease-in-out,
+                color 0.4s ease-in-out,
+                content 0.4s ease-in-out;
+}
+
+.navigation-btn::after {
+    content: " →";
+    opacity: 0;
+    margin-left: -0.5rem;
+
+    transition: opacity 0.4s ease-in-out,
+                margin-left 0.4s ease-in-out;
+}
+
+.navigation-btn:hover::after {
+    opacity: 1;
+    margin-left: 0.5rem;
+}
+
+.navigation-btn:hover {
+    background-color: #E2C382;
+    color: #1D263C;
+}
+
+/* Disciplines / Courses Section End */
+
+/* Academy Statistics Section Start */
+
+.statistics {
+    background-color: #0B1326;
+    max-width: 100vw;
+    padding: 5em 0;
+    text-align: center;
+}
+
+.statistics h2 {
+    font-size: 2.5em;
+    color: white;
+    margin-bottom: 1.5em;
+}
+
+.stats {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    gap: 4em;
+}
+
+.stat .number {
+    font-family: "Cinzel", serif;
+    font-weight: 700;
+    font-size: 2.5em;
+    color: #E2C382;
+}
+
+.stat .label {
+    color: #CAC0B1;
+    font-size: 0.9em;
+    margin-top: 0.5em;
+}
+
+/* Academy Statistics Section End */
+
+/* Legends / Legendary Alumni Section Start */
+
+#HallOfLegends {
+    background:linear-gradient(#0a1124cc,
+            #0a1124d9),
+            url(images/Hall_of_legends.png);
+
+    background-size: cover;
+    background-position: center;
+}
+
+#valerius {
+        background: url(images/Heroes/Sir_Leon.jpeg);
+
+        background-size: cover;
+        background-position: center;
+}
+
+#azrakh {
+            background: url(images/Heroes/Azrakh_The_Eternal.jpeg);
+
+            background-size: cover;
+            background-position: center;
+}
+
+#selene {
+    /* background:
+        linear-gradient(#0a1124cc,
+            #0a1124d9),
+        url(images/Heroes/Selene_Astra.jpeg);
+*/
+background: url(images/Heroes/Selene_Astra.jpeg);
+background-size: cover;
+background-position: center; 
+}
+
+#dragon {
+    background: url(images/Heroes/Dragon_emperor.jpeg);
+
+    background-size: cover;
+    background-position: center;
+}
+
+#inventor {
+    background: url(images/Heroes/great_inventor.jpeg);
+
+    background-size: cover;
+    background-position: center;
+}
+
+.legends {
+    background-color: #060E20;
+    max-width: 100vw;
+    padding: 5em 0;
+    text-align: center;
+
+    border-bottom: 1px solid #E2C382;
+}
+
+.legends h2 {
+    font-size: 2.5em;
+    color: white;
+    margin-bottom: 1.5em;
+}
+
+.legends-grid {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    gap: 3em;
+    padding: 0 4em 1em;
+}
+
+.legends-grid > li {
+    list-style: none;
+    /* flex: 1; */
+    /* width: 20em;
+    height: 13em; */
+    width: 256px;
+    height: 350px;
+
+    /* transition: transform 0.3s ease, 
+                border-color 0.3s ease, 
+                box-shadow 0.3s ease; */
+}
+
+/* .legends-grid > li:hover {
+    background-color: #131B2E;
+} */
+
+.legend-card {
+    background-color: #131B2E;
+    padding: 1.5em 2em;
+    border: 1px solid #E2C382;
+    border-radius: 1em;
+    width: 256px;
+    height: 350px;
+    position: relative;
+    /* flex: 1; */
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5em;
+    text-align: left;
+}
+
+/* image hover to opaque */
+.legend-card {
+    position: relative;
+    overflow: hidden;
+
+    background-size: cover;
+    background-position: center;
+}
+
+.legend-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(#0a1124cc, #0a1124d9);
+
+    transition: opacity .4s;
+}
+
+.legend-role, .legend-name, .legendd-class, .legend-hook, .legend-note {
+    position: relative;
+    z-index: 1;
+    transition: opacity .4s;
+}
+
+.legend-card:hover .legend-role,
+.legend-card:hover .legend-name,
+.legend-card:hover .legend-class,
+.legend-card:hover .legend-hook,
+.legend-card:hover .legend-note {
+    opacity: 0;
+}
+
+.legend-card:hover::before {
+    opacity: 0;
+}
+
+
+.legend-role {
+    color: #E2C382;
+    font-size: 0.8em;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+}
+
+.legend-name {
+    color: white;
+    font-size: 1.2em;
+}
+
+.legend-class {
+    color: #99906B;
+    font-size: 0.8em;
+    font-style: italic;
+}
+
+.legend-hook,
+.legend-note {
+    color: #CAC0B1;
+    font-size: 0.9em;
+    line-height: 1.7em;
+}
+
+.legend-note {
+    color: #99906B;
+    font-size: 0.8em;
+    font-style: italic;
+}
+
+.legends > .btn {
+    display: block;
+    width: fit-content;
+    margin: 0 auto;
+    background-color: transparent;
+    color: #E2C382;
+    border: 2px solid #E2C382;
+}
+
+.legends > .btn:hover {
+    background-color: #E2C382;
+    color: #1D263C;
+}
+
+.home .legend-role {
+    flex: 0.2;
+}
+
+.home .legend-name {
+    flex: 1.5;
+}
+
+.home .legend-hook {
+    flex: 2;
+}
+
+/* Legends / Legendary Alumni Section End */
+
+/* Student Life Section Start */
+
+.student-life {
+    background-color: #0B1326;
+    max-width: 100vw;
+    padding: 5em 0;
+    text-align: center;
+}
+
+.student-life h2 {
+    font-size: 2.5em;
+    color: white;
+    margin-bottom: 1.5em;
+}
+
+.student-life-grid {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    gap: 3em;
+    padding: 0 4em;
+}
+
+.life-card {
+    background-color: #131B2E;
+    padding: 1.5em 2em;
+    border: 1px solid #E2C382;
+    border-radius: 1em;
+    width: 15em;
+    height: 100%;
+    text-align: left;
+
+    transition: transform 0.3s ease, 
+                border-color 0.3s ease, 
+                box-shadow 0.3s ease;
+}
+
+.life-card:hover {
+    transform: translateY(-6px);
+    border-color: #E2C382;
+    box-shadow: 0 12px 30px rgba(226,195,130,.18);
+}
+
+.life-card .header {
+    display: flex;
+    align-items: center;
+    gap: 0.75em;
+    margin-bottom: 0.75em;
+}
+
+.life-card .icon {
+    font-size: 1.5em;
+}
+
+.life-card h3 {
+    color: #E2C382;
+    font-size: 1.1em;
+}
+
+.life-card p {
+    color: #CAC0B1;
+    font-size: 0.9em;
+    line-height: 1.7em;
+}
+
+/* Student Life Section End */
+
+/* Call to Action Section Start */
+
+.cta {
+    background-color: #1D263C;
+    max-width: 100vw;
+    padding: 6em 2em;
+    text-align: center;
+}
+
+.cta-content {
+    max-width: 60ch;
+    margin: 0 auto;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5em;
+}
+
+.cta-content h2 {
+    color: white;
+    font-size: 2.2em;
+}
+
+.cta-content p {
+    color: #CAC0B1;
+}
+
+.cta-content .btn {
+    background-color: #E2C382;
+    color: #3F2E00;
+}
+
+/* Call to Action Section End */
+
+/* Courses Page Extras Start */
+
+/* Learning Paths / Categories - shares the feature-card visual language
+   but uses its own class names since the markup differs slightly. */
+
+.learning-paths {
+    background-color: #0B1326;
+    max-width: 100vw;
+    padding: 5em 0;
+    text-align: center;
+}
+
+.learning-paths h2 {
+    font-size: 2.5em;
+    color: white;
+    margin-bottom: 1em;
+}
+
+.categories-grid {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    gap: 3em;
+    padding: 0 4em;
+}
+
+.categories-grid > li{
+    transition: transform 0.3s ease, 
+                border-color 0.3s ease, 
+                box-shadow 0.3s ease;    
+}
+.categories-grid > li:hover {
+    transform: translateY(-6px);
+    border-color: #E2C382;
+    box-shadow: 0 12px 30px rgba(226,195,130,.18);
+}
+
+
+
+.category-card {
+    background-color: #131B2E;
+    padding: 1.5em 2em;
+    border: 1px solid #E2C382;
+    border-radius: 1em;
+    width: 16em;
+    height: 100%;
+    text-align: left;
+
+    display: flex;
+    flex-direction: column;
+    gap: 0.75em;
+}
+
+.category-icon, .category-title, .category-description {
+    text-align: left;
+}
+
+.category-icon {
+    text-align: start;
+    font-size: 2.5em;
+    color: #E2C382;
+    flex: 0.6;
+    width: 1.3em;
+}
+
+.category-title {
+    flex: 0.5;
+    color: #E2C382;
+    font-size: 1.1em;
+}
+
+.category-description {
+    color: #CAC0B1;
+    font-size: 0.9em;
+    line-height: 1.7em;
+    flex: 1;
+}
+
+/* Student Progression Roadmap Start */
+
+.roadmap {
+    background-color: #060E20;
+    max-width: 100vw;
+    padding: 5em 4em;
+}
+
+.roadmap h2 {
+    font-size: 2.5em;
+    color: white;
+    text-align: center;
+    margin-bottom: 2em;
+}
+
+.roadmap-list {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    gap: 3em;
+}
+
+.roadmap-step {
+    flex: 1;
+    max-width: 16em;
+    padding: 1.5em 1.5em;
+    border-top: 3px solid #E2C382;
+}
+
+.roadmap-year {
+    color: #99906B;
+    font-size: 0.85em;
+    font-style: italic;
+    margin-bottom: 0.5em;
+}
+
+.roadmap-stage {
+    color: #E2C382;
+    font-size: 1.2em;
+    margin-bottom: 0.75em;
+}
+
+.roadmap-description {
+    color: #CAC0B1;
+    font-size: 0.9em;
+    line-height: 1.7em;
+}
+
+/* Student Progression Roadmap End */
+
+/* Weekly Schedule Section Start */
+
+.schedule {
+    background-color: #0B1326;
+    max-width: 100vw;
+    padding: 5em 4em;
+    text-align: center;
+}
+
+.schedule h2 {
+    font-size: 2.5em;
+    color: white;
+    margin-bottom: 1.5em;
+}
+
+.schedule-table {
+    width: 100%;
+    max-width: 60em;
+    margin: 0 auto;
+    border-collapse: collapse;
+}
+
+.schedule-table caption {
+    color: #99906B;
+    font-size: 0.9em;
+    font-style: italic;
+    margin-bottom: 1em;
+}
+
+.schedule-table th,
+.schedule-table td {
+    padding: 0.9em 1em;
+    border: 1px solid rgba(226, 195, 130, 0.3);
+    color: #CAC0B1;
+    font-size: 0.9em;
+}
+
+.schedule-table thead th {
+    background-color: #131B2E;
+    color: #E2C382;
+    font-family: "Cinzel", serif;
+    font-weight: 600;
+}
+
+.schedule-table tbody th {
+    color: #E2C382;
+    text-align: left;
+    background-color: #131B2E;
+}
+
+/* Weekly Schedule Section End */
+
+/* Graduation Requirements Section Start */
+
+.graduation {
+    background-color: #060E20;
+    max-width: 100vw;
+    padding: 5em 4em;
+    text-align: center;
+}
+
+.graduation h2 {
+    font-size: 2.5em;
+    color: white;
+    margin-bottom: 1.5em;
+}
+
+.checklist {
+    list-style: none;
+    max-width: 50ch;
+    margin: 0 auto;
+
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+    text-align: left;
+}
+
+.checklist li {
+    color: #CAC0B1;
+    font-size: 0.95em;
+    line-height: 1.6em;
+    padding-left: 1.75em;
+    position: relative;
+}
+
+.checklist li::before {
+    content: '✓';
+    position: absolute;
+    left: 0;
+    color: #E2C382;
+    font-weight: bold;
+}
+
+/* Graduation Requirements Section End */
+
+/* Courses Page Extras End */
+
+/* Faculty Page: Meet the Headmaster Start */
+
+.headmaster-section {
+    background-color: #0B1326;
+    max-width: 100vw;
+    padding: 5em 4em;
+    text-align: center;
+}
+
+.headmaster-section h2 {
+    font-size: 2.5em;
+    color: white;
+    margin-bottom: 2em;
+}
+
+.headmaster {
+    max-width: 60ch;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.headmaster-info {
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+}
+
+.headmaster-title {
+    color: #E2C382;
+    font-style: italic;
+}
+
+.headmaster-name {
+    color: white;
+    font-size: 1.8em;
+}
+
+.headmaster-facts {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2em;
+    margin: 0.5em 0;
+}
+
+.headmaster-facts dt {
+    color: #99906B;
+    font-size: 0.8em;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.headmaster-facts dd {
+    color: #CAC0B1;
+    margin-top: 0.25em;
+}
+
+.headmaster-description {
+    color: #CAC0B1;
+    line-height: 1.7em;
+}
+
+.headmaster-quote {
+    border-left: 4px solid #E2C382;
+    padding-left: 1em;
+    color: white;
+    font-style: italic;
+}
+
+.fun-fact {
+    color: #CAC0B1;
+    font-size: 0.9em;
+}
+
+.fun-fact-label {
+    color: #E2C382;
+    font-weight: 600;
+}
+
+/* Faculty Page: Meet the Headmaster End */
+
+/* Faculty Grid Section Start */
+
+.faculty {
+    background-color: #060E20;
+    max-width: 100vw;
+    padding: 5em 4em;
+    text-align: center;
+}
+
+.faculty h2 {
+    font-size: 2.5em;
+    color: white;
+    margin-bottom: 2em;
+}
+
+.faculty-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    list-style: none;
+    gap: 2em;
+}
+
+.faculty-card {
+    position: relative;
+    background-color: #131B2E;
+    padding: 1.5em 2em;
+    border: 1px solid #E2C382;
+    border-radius: 1em;
+    width: 20em;
+    height: 100%;
+    text-align: left;
+
+    display: flex;
+    flex-direction: column;
+    gap: 0.6em;
+}
+
+.faculty-title {
+    color: #99906B;
+    font-size: 0.85em;
+    font-style: italic;
+}
+
+.faculty-name {
+    color: white;
+    font-size: 1.2em;
+}
+
+.faculty-meta {
+    color: #E2C382;
+    font-size: 0.85em;
+}
+
+.faculty-specialty {
+    color: #CAC0B1;
+    font-size: 0.85em;
+    font-weight: 600;
+}
+
+.faculty-description {
+    color: #CAC0B1;
+    font-size: 0.9em;
+    line-height: 1.7em;
+}
+
+.faculty-spell {
+    color: #CAC0B1;
+    font-size: 0.85em;
+}
+
+.faculty-spell span {
+    color: #E2C382;
+    font-weight: 600;
+}
+
+.faculty-quote {
+    border-left: 4px solid #E2C382;
+    padding-left: 1em;
+    color: #beb5a3;
+    font-style: italic;
+    font-size: 0.85em;
+}
+
+.faculty-emblem {
+    position: absolute;
+    top: 0.5em;
+    right: 0.5em;
+    font-size: 1.5em;
+}
+
+/* Faculty Grid Section End */
+
+/* Hall of Heroes / Students Section Start */
+
+.students {
+    background-color: #0B1326;
+    max-width: 100vw;
+    padding: 5em 4em;
+    text-align: center;
+}
+
+.students h2 {
+    font-size: 2.5em;
+    color: white;
+    margin-bottom: 2em;
+}
+
+.students-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    list-style: none;
+    gap: 2em;
+}
+
+.student-card {
+    background-color: #131B2E;
+    padding: 1.5em 2em;
+    border: 1px solid #E2C382;
+    border-radius: 1em;
+    width: 20em;
+    height: 100%;
+    text-align: left;
+
+    display: flex;
+    flex-direction: column;
+    gap: 0.6em;
+}
+
+.student-title {
+    color: #99906B;
+    font-size: 0.85em;
+    font-style: italic;
+}
+
+.student-name {
+    color: white;
+    font-size: 1.2em;
+}
+
+.student-meta {
+    color: #E2C382;
+    font-size: 0.85em;
+}
+
+.student-specialty {
+    color: #CAC0B1;
+    font-size: 0.85em;
+    font-weight: 600;
+}
+
+.student-description {
+    color: #CAC0B1;
+    font-size: 0.9em;
+    line-height: 1.7em;
+}
+
+.student-weapon,
+.student-goal {
+    color: #CAC0B1;
+    font-size: 0.85em;
+}
+
+.student-weapon span,
+.student-goal span {
+    color: #E2C382;
+    font-weight: 600;
+}
+
+.student-trivia {
+    color: #99906B;
+    font-size: 0.8em;
+    font-style: italic;
+    margin-top: auto;
+}
+
+/* Hall of Heroes / Students Section End */
+
+/* Academy Philosophy Section Start */
+
+.philosophy {
+    background-color: #060E20;
+    max-width: 100vw;
+    padding: 6em 4em;
+    text-align: center;
+}
+
+.philosophy h2 {
+    font-size: 2.5em;
+    color: white;
+    margin-bottom: 1.5em;
+}
+
+.philosophy .body-text {
+    max-width: 70ch;
+    margin: 0 auto;
+    color: #CAC0B1;
+    line-height: 1.8em;
+}
+
+/* Academy Philosophy Section End */
+
+/* Admission Page: Who Can Apply Section Start */
+
+.eligibility {
+    background-color: #0B1326;
+    max-width: 100vw;
+    padding: 5em 4em;
+    text-align: center;
+}
+
+.eligibility h2 {
+    font-size: 2.5em;
+    color: white;
+    margin-bottom: 1.5em;
+}
+
+/* Admission Page: Who Can Apply Section End */
+
+/* Admission Process / Timeline Section Start */
+
+.admission-process {
+    background-color: #060E20;
+    max-width: 100vw;
+    padding: 5em 4em;
+}
+
+.admission-process h2 {
+    font-size: 2.5em;
+    color: white;
+    text-align: center;
+    margin-bottom: 2em;
+}
+
+.timeline {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    gap: 3em;
+}
+
+.timeline-step {
+    flex: 1;
+    max-width: 16em;
+    padding: 1.5em 1.5em;
+    border-top: 3px solid #E2C382;
+}
+
+.timeline-step-number {
+    color: #99906B;
+    font-size: 0.85em;
+    font-style: italic;
+    margin-bottom: 0.5em;
+}
+
+.timeline-step-name {
+    color: #E2C382;
+    font-size: 1.2em;
+    margin-bottom: 0.75em;
+}
+
+.timeline-step-description {
+    color: #CAC0B1;
+    font-size: 0.9em;
+    line-height: 1.7em;
+}
+
+/* Admission Process / Timeline Section End */
+
+/* Dormitories Section Start */
+
+.dormitories {
+    background-color: #0B1326;
+    max-width: 100vw;
+    padding: 5em 4em;
+    text-align: center;
+}
+
+.dormitories h2 {
+    font-size: 2.5em;
+    color: white;
+    margin-bottom: 2em;
+}
+
+.houses-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    list-style: none;
+    gap: 3em;
+}
+
+.house-card {
+    background-color: #131B2E;
+    padding: 1.5em 2em;
+    border: 1px solid #E2C382;
+    border-radius: 1em;
+    width: 18em;
+    text-align: left;
+    height: 100%;
+
+    display: flex;
+    flex-direction: column;
+    gap: 0.6em;
+}
+
+.house-name {
+    color: #E2C382;
+    font-size: 1.2em;
+}
+
+.house-values {
+    color: #99906B;
+    font-size: 0.85em;
+    font-style: italic;
+}
+
+.house-description {
+    color: #CAC0B1;
+    font-size: 0.9em;
+    line-height: 1.7em;
+}
+
+.house-crest {
+    color: #beb5a3;
+    font-size: 0.8em;
+}
+
+/* Dormitories Section End */
+
+/* Application Form Section Start */
+
+.application-form {
+    background-color: #060E20;
+    max-width: 100vw;
+    padding: 5em 4em;
+}
+
+.application-form h2 {
+    font-size: 2.5em;
+    color: white;
+    text-align: center;
+    margin-bottom: 1.5em;
+}
+
+.application-form form {
+    max-width: 40em;
+    margin: 0 auto;
+
+    display: flex;
+    flex-direction: column;
+    gap: 1.5em;
+}
+
+.form-field {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5em;
+}
+
+.form-field label {
+    color: #E2C382;
+    font-size: 0.9em;
+    font-weight: 600;
+}
+
+.form-field input,
+.form-field select,
+.form-field textarea {
+    background-color: #131B2E;
+    border: 1px solid rgba(226, 195, 130, 0.4);
+    border-radius: 4px;
+    padding: 0.7em 1em;
+    color: #CAC0B1;
+    font-family: "Inter", sans-serif;
+    font-size: 0.95em;
+}
+
+.form-field input:focus,
+.form-field select:focus,
+.form-field textarea:focus {
+    outline: none;
+    border-color: #E2C382;
+}
+
+.form-field textarea {
+    resize: vertical;
+}
+
+.application-form .btn-primary {
+    align-self: flex-start;
+}
+
+/* Application Form Section End */
+
+/* Frequently Asked Questions Section Start */
+
+.faq {
+    background-color: #0B1326;
+    max-width: 100vw;
+    padding: 5em 4em;
+}
+
+.faq h2 {
+    font-size: 2.5em;
+    color: white;
+    text-align: center;
+    margin-bottom: 2em;
+}
+
+.faq-list {
+    max-width: 60em;
+    margin: 0 auto;
+
+    display: flex;
+    flex-direction: column;
+    gap: 1.5em;
+}
+
+.faq-item {
+    padding-bottom: 1.5em;
+    border-bottom: 1px solid rgba(226, 195, 130, 0.2);
+}
+
+.faq-item dt {
+    color: #E2C382;
+    font-size: 1.1em;
+    font-weight: 600;
+    margin-bottom: 0.5em;
+}
+
+.faq-item dd {
+    color: #CAC0B1;
+    font-size: 0.95em;
+    line-height: 1.7em;
+}
+
+/* Frequently Asked Questions Section End */
+
+/* Site Footer Start */
+
+body > footer {
+    background-color: #0A1124;
+    max-width: 100vw;
+    padding: 4em 4em 0;
+}
+
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    gap: 4em;
+    padding-bottom: 3em;
+    border-bottom: 1px solid rgba(226, 195, 130, 0.2);
+}
+
+.footer-top .brand {
+    flex: 1;
+}
+
+.footer-top .brand img {
+    width: 3em;
+    height: auto;
+    margin-bottom: 0.75em;
+}
+
+.footer-top .brand p {
+    color: #CAC0B1;
+    font-family: "Cinzel", serif;
+    font-size: 1.1em;
+}
+
+.footer-nav,
+.contact {
+    flex: 1;
+}
+
+.footer-nav h2,
+.contact h2 {
+    color: #E2C382;
+    font-size: 1.1em;
+    margin-bottom: 1em;
+}
+
+.footer-nav ul {
+    list-style: none;
+
+    display: flex;
+    flex-direction: column;
+    gap: 0.75em;
+}
+
+.footer-nav a {
+    color: #CAC0B1;
+    text-decoration: none;
+}
+
+.footer-nav a:hover {
+    color: #E2C382;
+}
+
+.contact p {
+    color: #CAC0B1;
+    margin-bottom: 0.75em;
+}
+
+.contact a {
+    color: #CAC0B1;
+    text-decoration: none;
+}
+
+.contact a:hover {
+    color: #E2C382;
+}
+
+.footer-bottom {
+    padding: 2em 0;
+    text-align: center;
+}
+
+.footer-bottom p {
+    color: #99906B;
+    font-size: 0.85em;
+}
+
+/* Site Footer End */
