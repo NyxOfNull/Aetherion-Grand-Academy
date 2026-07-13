@@ -47,7 +47,7 @@ Aetherion-Grand-Academy/
 ├── faculty.html
 ├── admissions.html
 │
-├── css/
+├── style.css
 ├── images/
 └── README.md
 ```
